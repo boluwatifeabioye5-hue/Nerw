@@ -164,17 +164,20 @@ video {
     gap: 5px;
     overflow-x: scroll;
 }
-.gallary::-webkit-scrollbar{
+
+.gallary::-webkit-scrollbar {
     height: 5px;
 }
-.gallary::-webkit-scrollbar-track{
-    background-image: linear-gradient(to bottom,white 90%,#ececec 90%);
+
+.gallary::-webkit-scrollbar-track {
+    background-image: linear-gradient(to bottom, white 90%, #ececec 90%);
     margin: 0 7vw 0 7vw;
     border-radius: 10px;
 }
-.gallary::-webkit-scrollbar-thumb{
+
+.gallary::-webkit-scrollbar-thumb {
     background-color: #00283c;
-    background-clip:padding-box ;
+    background-clip: padding-box;
 
 }
 
@@ -223,4 +226,159 @@ video {
     font-weight: 700;
     color: #00283c;
     font-size: 20px;
+}
+
+.sectionC {
+    padding-top: 15vh;
+    display: flex;
+    justify-content: center;
+    gap: 1vw;
+}
+
+.sectionC1 {
+    width: 48%;
+    height: 95vh;
+    overflow: hidden;
+}
+
+.inner {
+    width: 100%;
+    height: 100%;
+    background-image: url(../img/mwatch.avif);
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 6vw;
+    gap: 5vh;
+    transition: all 0.8s ease-in-out;
+
+}
+
+.inner:hover{
+    transform: scale(1.1);
+}
+
+.sectionC2 {
+    width: 48%;
+    height: 95vh;
+    overflow: hidden;
+}
+.iner{
+    width: 100%;
+    height: 100%;
+    background-image: url(../img/wowatch.avif);
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 6vw;
+    gap: 5vh;
+    transition: all 0.8s ease-in-out;
+}
+.iner:hover{
+    transform: scale(1.1);
+}
+
+.men {
+    font-size: 35px;
+    color: #ffffff;
+}
+
+.wom {
+    font-size: 16px;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+
+.item {
+    width: 23%;
+    display: flex;
+    flex-direction: column;
+    gap: 2vh;
+    flex-shrink: 0;
+}
+
+.gallaryImg {
+    width: 100%;
+    height: 350px;
+    background-color: #ececec;
+    padding: 2vw;
+}
+
+.gallary {
+    padding: 10vh 0 15vh 5vw;
+    display: flex;
+    gap: 5px;
+    overflow-x: scroll;
+}
+
+.gallary::-webkit-scrollbar {
+    height: 5px;
+}
+
+.gallary::-webkit-scrollbar-track {
+    background-image: linear-gradient(to bottom, white 90%, #ececec 90%);
+    margin: 0 7vw 0 7vw;
+    border-radius: 10px;
+}
+
+.gallary::-webkit-scrollbar-thumb {
+    background-color: #00283c;
+    background-clip: padding-box;
+
+}
+
+.gallarysmall {
+    height: 50px;
+    width: 100%;
+    display: flex;
+    gap: 3px;
+}
+
+.smallimg {
+    height: 100%;
+    flex: 1;
+    background-color: #ececec;
+    padding: 5px;
+}
+
+.conq {
+    color: black;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.steel {
+    color: #666;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.amount {
+    color: #666;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.alt {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.four {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+    color: #00283c;
+    font-size: 20px;
+}
+
+.sectionD {
+    margin-top: 15vh;
 }
